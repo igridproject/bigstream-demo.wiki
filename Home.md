@@ -14,8 +14,6 @@ Token :: Generate at -> [http://demo.bs.igridproject.info/token](http://demo.bs.
 ```
 GET :: http://demo.bs.igridproject.info/io/example.ex01?msg=hello&name=kamron
 ```
-
-Token :: Generate at -> [http://phayao.bs.igridproject.info/token](http://phayao.bs.igridproject.info/token)
 ## NB UDP Channel
 * IP Address :: 203.185.71.24
 * PORT :: 19150

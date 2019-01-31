@@ -1,4 +1,4 @@
-# BigStream Demotration
+BigStream Demotration Wiki
 
 ## Configuration
 ```

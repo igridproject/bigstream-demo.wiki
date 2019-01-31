@@ -1,6 +1,6 @@
 BigStream Demotration Wiki
 
-## Configuration
+## API Configuration
 ```
 Control API :: http://demo.bs.igridproject.info/api
 Storage API :: http://demo.bs.igridproject.info/api
@@ -14,3 +14,11 @@ Token :: Generate at -> [http://demo.bs.igridproject.info/token](http://demo.bs.
 ```
 GET :: http://demo.bs.igridproject.info/io/example.ex01?msg=hello&name=kamron
 ```
+## Resource URL
+* Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
+* DashBoard :: http://freeboard.igridproject.info
+* AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
+* BigStream Console :: [Download](http://dev.ict.up.ac.th/bigstream_console)
+* Line Notify :: https://notify-bot.line.me/th/
+* Open Weather API :: https://openweathermap.org
+* TMD Radar :: http://weather.tmd.go.th

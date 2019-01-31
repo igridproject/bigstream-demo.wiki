@@ -24,14 +24,14 @@ GET :: http://demo.bs.igridproject.info/io/example.ex01?msg=hello&name=kamron
 * PORT :: 19150
 
 ## Tools & Utility
-* BigStream Console :: [download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
+* BigStream Console :: [Download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
 * VirtualBox :: https://www.virtualbox.org/wiki/Downloads
 * PostMan :: https://www.getpostman.com/apps
 * Putty :: https://www.putty.org
 * AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
 
 ## Resource URL
-* Storage Documentation :: [read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
+* Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * DashBoard :: http://freeboard.igridproject.info
 * Line Notify :: https://notify-bot.line.me/th/
 * Open Weather API :: https://openweathermap.org

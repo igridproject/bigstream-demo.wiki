@@ -10,7 +10,7 @@ BigStream Demotration Wiki
 Control API :: http://demo.bs.igridproject.info/api
 Storage API :: http://demo.bs.igridproject.info/api
 ```
-Token :: Generate at -> [http://demo.bs.igridproject.info/token](http://demo.bs.igridproject.info/token)
+Token :: generate at -> [http://demo.bs.igridproject.info/token](http://demo.bs.igridproject.info/token)
 
 ## HTTP Push Channel
 * URL Pattern :: http://demo.bs.igridproject.info/io/vo_name.appKey?key1=val1&key2=val2

@@ -31,7 +31,7 @@ GET :: http://demo.bs.igridproject.info/io/example.ex01?msg=hello&name=kamron
 * AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
 
 ## Resource URL
-* Presentation :: [Pdf](https://drive.google.com/file/d/18fGaD0lHpyGZj7wMIT40w4LdMxkOj5qY/view?usp=sharing)
+* Presentation :: [PDF](https://drive.google.com/file/d/18fGaD0lHpyGZj7wMIT40w4LdMxkOj5qY/view?usp=sharing)
 * Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * DashBoard :: http://freeboard.igridproject.info
 * Line Notify :: https://notify-bot.line.me/th/

@@ -33,6 +33,7 @@ GET :: http://demo.bs.igridproject.info/io/example.ex01?msg=hello&name=kamron
 ## Resource URL
 * Presentation :: [PDF](https://drive.google.com/file/d/18fGaD0lHpyGZj7wMIT40w4LdMxkOj5qY/view?usp=sharing)
 * Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
+* Advance Installation :: [Read](https://docs.google.com/document/d/1enclfXP_IFKvOqN55E9zIlMEO8IyqZy2tOMm1AbCf9s/edit?usp=sharing)
 * DashBoard :: http://freeboard.igridproject.info
 * Line Notify :: https://notify-bot.line.me/th/
 * Open Weather API :: https://openweathermap.org

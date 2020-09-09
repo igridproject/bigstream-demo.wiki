@@ -22,9 +22,9 @@ GET :: http://demo-bs1.bigstream.cloud/io/example.ex01?msg=hello&name=kamron
 ## Tools & Utility
 * BigStream Console :: [Download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
 * Python :: [Download](https://www.python.org/downloads/)
-* VirtualBox :: https://www.virtualbox.org/wiki/Downloads
 * PostMan :: https://www.getpostman.com/apps
 * Putty :: https://www.putty.org
+* VirtualBox :: https://www.virtualbox.org/wiki/Downloads
 * AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
 
 ## Resource URL

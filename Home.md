@@ -7,17 +7,17 @@ BigStream Demotration Wiki
 
 ## API Configuration
 ```
-Control API :: http://demo-bs1.igridproject.info/bs1.2
-Storage API :: http://demo-bs1.igridproject.info/bs1.2
+Control API :: http://demo-bs1.bigstream.cloud/bs1.2
+Storage API :: http://demo-bs1.bigstream.cloud/bs1.2
 ```
-Token :: generate at -> [http://demo-bs1.igridproject.info/token/](http://demo-bs1.igridproject.info/token/)
+Token :: generate at -> [http://demo-bs1.bigstream.cloud/bs1.2/token/](http://demo-bs1.bigstream.cloud/bs1.2/token/)
 
 ## HTTP Push Channel
-* URL Pattern :: http://demo-bs1.igridproject.info/io/vo_name.appKey?key1=val1&key2=val2
+* URL Pattern :: http://demo-bs1.bigstream.cloud/io/vo_name.appKey?key1=val1&key2=val2
 * Example
   * Send msg=hello,name=kamron to vo `example` and appKey `ex01` 
 ```
-GET :: http://demo-bs1.igridproject.info/io/example.ex01?msg=hello&name=kamron
+GET :: http://bigstream.cloud/io/example.ex01?msg=hello&name=kamron
 ```
 ## NB UDP Channel
 * IP Address :: 203.185.71.24

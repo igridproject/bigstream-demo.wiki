@@ -17,12 +17,8 @@ Token :: generate at -> [http://demo-bs1.bigstream.cloud/token/](http://demo-bs1
 * Example
   * Send msg=hello,name=kamron to vo `example` and appKey `ex01` 
 ```
-GET :: http://bigstream.cloud/io/example.ex01?msg=hello&name=kamron
+GET :: http://demo-bs1.bigstream.cloud/io/example.ex01?msg=hello&name=kamron
 ```
-## NB UDP Channel
-* IP Address :: 203.185.71.24
-* PORT :: 19150
-
 ## Tools & Utility
 * BigStream Console :: [Download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
 * VirtualBox :: https://www.virtualbox.org/wiki/Downloads

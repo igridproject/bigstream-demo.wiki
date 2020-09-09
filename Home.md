@@ -10,7 +10,7 @@ BigStream Demotration Wiki
 Control API :: http://demo-bs1.bigstream.cloud/bs1.2
 Storage API :: http://demo-bs1.bigstream.cloud/bs1.2
 ```
-Token :: generate at -> [http://demo-bs1.bigstream.cloud/bs1.2/token/](http://demo-bs1.bigstream.cloud/bs1.2/token/)
+Token :: generate at -> [http://demo-bs1.bigstream.cloud/token/](http://demo-bs1.bigstream.cloud/token/)
 
 ## HTTP Push Channel
 * URL Pattern :: http://demo-bs1.bigstream.cloud/io/vo_name.appKey?key1=val1&key2=val2

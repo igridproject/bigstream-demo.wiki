@@ -21,13 +21,14 @@ GET :: http://demo-bs1.bigstream.cloud/io/example.ex01?msg=hello&name=kamron
 ```
 ## Tools & Utility
 * BigStream Console :: [Download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
+* Python :: [Download](https://www.python.org/downloads/)
 * VirtualBox :: https://www.virtualbox.org/wiki/Downloads
 * PostMan :: https://www.getpostman.com/apps
 * Putty :: https://www.putty.org
 * AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
 
 ## Resource URL
-* Presentation :: [PDF]
+* Presentation :: [PDF](https://drive.google.com/file/d/1A1oMhB9Pp_rsmUMHh_ofH7GZc7RowVx7/view?usp=sharing)
 * Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * Advance Installation :: [Read](https://docs.google.com/document/d/1enclfXP_IFKvOqN55E9zIlMEO8IyqZy2tOMm1AbCf9s/edit?usp=sharing)
 * Access Control Guide :: [Read](https://docs.google.com/document/d/1beymfq19WWlyINL2KG4eVyihDY5oxocC0aN4PYdPxXk/edit?usp=sharing)

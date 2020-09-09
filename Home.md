@@ -27,7 +27,7 @@ GET :: http://demo-bs1.bigstream.cloud/io/example.ex01?msg=hello&name=kamron
 * AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
 
 ## Resource URL
-* Presentation :: [PDF](https://drive.google.com/file/d/18fGaD0lHpyGZj7wMIT40w4LdMxkOj5qY/view?usp=sharing)
+* Presentation :: [PDF]
 * Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * Advance Installation :: [Read](https://docs.google.com/document/d/1enclfXP_IFKvOqN55E9zIlMEO8IyqZy2tOMm1AbCf9s/edit?usp=sharing)
 * Access Control Guide :: [Read](https://docs.google.com/document/d/1beymfq19WWlyINL2KG4eVyihDY5oxocC0aN4PYdPxXk/edit?usp=sharing)

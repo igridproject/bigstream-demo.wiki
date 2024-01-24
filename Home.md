@@ -7,17 +7,17 @@ BigStream Demotration Wiki
 
 ## API Configuration
 ```
-Control API :: http://demo-bs1.bigstream.cloud/bs1.2
-Storage API :: http://demo-bs1.bigstream.cloud/bs1.2
+Control API :: https://demo2.bigstream.cloud/bsctrl
+Storage API :: https://demo2.bigstream.cloud/bss
 ```
-Token :: generate at -> [http://demo-bs1.bigstream.cloud/token/](http://demo-bs1.bigstream.cloud/token/)
+Token :: generate at -> [http://demo2.bigstream.cloud/token/](http://demo2.bigstream.cloud/token/)
 
 ## HTTP Push Channel
-* URL Pattern :: http://demo-bs1.bigstream.cloud/io/vo_name.appKey?key1=val1&key2=val2
+* URL Pattern :: http://demo2.bigstream.cloud/io/vo_name.appKey?key1=val1&key2=val2
 * Example
   * Send msg=hello,name=kamron to vo `example` and appKey `ex01` 
 ```
-GET :: http://demo-bs1.bigstream.cloud/io/example.ex01?msg=hello&name=kamron
+GET :: http://demo2.bigstream.cloud/io/example.ex01?msg=hello&name=kamron
 ```
 ## Tools & Utility
 * BigStream Console :: [Download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
@@ -28,11 +28,11 @@ GET :: http://demo-bs1.bigstream.cloud/io/example.ex01?msg=hello&name=kamron
 * AIS NB_IOT Library :: https://github.com/AIS-DeviceInnovation/AIS_NB_BC95
 
 ## Resource URL
-* Presentation :: [PDF](https://drive.google.com/file/d/1A1oMhB9Pp_rsmUMHh_ofH7GZc7RowVx7/view?usp=sharing)
+* Presentation :: [PDF](https://drive.google.com/file/d/1RNDLfNxC-F78HYiet7phrxa5_ArjgIK2/view?usp=sharing)
 * Storage Documentation :: [Read](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * Advance Installation :: [Read](https://docs.google.com/document/d/1enclfXP_IFKvOqN55E9zIlMEO8IyqZy2tOMm1AbCf9s/edit?usp=sharing)
 * Access Control Guide :: [Read](https://docs.google.com/document/d/1beymfq19WWlyINL2KG4eVyihDY5oxocC0aN4PYdPxXk/edit?usp=sharing)
-* DashBoard :: http://freeboard.igridproject.info
+* DashBoard :: https://demo2.bigstream.cloud/grafana
 * Line Notify :: https://notify-bot.line.me/th/
 * Open Weather API :: https://openweathermap.org
 * TMD Radar :: http://weather.tmd.go.th
